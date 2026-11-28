@@ -412,6 +412,16 @@
       "openness": "open-source"
     },
     {
+      "id": "nba-home-court-advantage-2017-2026",
+      "title": "NBA Home-Court Advantage 2017-2026",
+      "url": "https://github.com/MrBridgeHQ/mrbridge-datasets/tree/main/nba-home-court-2017-2026",
+      "description": "Provides 11,777 NBA regular-season game results over ten seasons with scores, margins, venues, and neutral-site flags in CSV and JSON.",
+      "categoryId": "datasets-apis-feeds",
+      "sportTags": ["Basketball"],
+      "aiCapabilities": ["data-ingestion", "analytics-modeling"],
+      "openness": "open-data"
+    },
+    {
       "id": "fastf1",
       "title": "FastF1",
       "url": "https://github.com/theOehrly/Fast-F1",
