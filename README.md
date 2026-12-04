@@ -173,6 +173,7 @@ Open-source projects, open datasets, open APIs, reproducible research, and free 
 - **[awesome-football-analytics](https://github.com/diegopastor/awesome-football-analytics)** - Curates football analytics resources, datasets, software, and learning material. *(Sports: Soccer; AI: analytics-modeling, data-ingestion)*
 - **[awesome-soccer-analytics](https://github.com/matiasmascioto/awesome-soccer-analytics)** - Collects soccer analytics resources in English and Spanish. *(Sports: Soccer; AI: analytics-modeling, data-ingestion)*
 - **[awesome-sports-analytics](https://github.com/AtomScott/awesome-sports-analytics)** - Collects sports analytics datasets, tools, papers, and learning resources. *(Sports: Multi-sport; AI: analytics-modeling, data-ingestion)*
+- **[awesome-tennis-ai](https://github.com/Spherely/awesome-tennis-ai)** - Curates verified Tennis AI computer vision models, datasets, landmark papers, smart courts, and coaching tools in 6 locales. *(Sports: Tennis/Racquet; AI: computer-vision, tracking, analytics-modeling)*
 - **[football_analytics](https://github.com/eddwebster/football_analytics)** - Curates football analytics projects, data, and public resources. *(Sports: Soccer; AI: analytics-modeling, data-ingestion)*
 
 
