@@ -402,6 +402,16 @@
       "openness": "open-api"
     },
     {
+      "id": "ufcalendar-mma-fight-data-api",
+      "title": "UFCalendar MMA Fight Data API",
+      "url": "https://api.ufcalendar.com/docs",
+      "description": "Provides an MMA API and remote MCP server for UFC, PFL, OKTAGON, BKFC, RIZIN and KSW events, fight cards, results, round stats, fighter records, rankings history, and judges' scorecards.",
+      "categoryId": "datasets-apis-feeds",
+      "sportTags": ["Combat Sports"],
+      "aiCapabilities": ["data-ingestion", "analytics-modeling"],
+      "openness": "free-dev-tier"
+    },
+    {
       "id": "nba-api",
       "title": "nba_api",
       "url": "https://github.com/swar/nba_api",

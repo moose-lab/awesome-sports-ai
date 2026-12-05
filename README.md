@@ -111,6 +111,7 @@ Open-source projects, open datasets, open APIs, reproducible research, and free 
 - **[nba_api](https://github.com/swar/nba_api)** - Provides a Python client for NBA.com stats endpoints and basketball data workflows. *(Sports: Basketball; AI: data-ingestion)*
 - **[StatsBomb Open Data](https://github.com/statsbomb/open-data)** - Provides free soccer event data for public analysis and modeling. *(Sports: Soccer; AI: data-ingestion, benchmarking)*
 - **[Toornament API](https://developer.toornament.com/)** - Provides APIs for building tournament, match, calendar, ranking, and registration workflows. *(Sports: Esports, Multi-sport; AI: operations, data-ingestion)*
+- **[UFCalendar MMA Fight Data API](https://api.ufcalendar.com/docs)** - Provides an MMA API and remote MCP server for UFC, PFL, OKTAGON, BKFC, RIZIN and KSW events, fight cards, results, round stats, fighter records, rankings history, and judges' scorecards. *(Sports: Combat Sports; AI: data-ingestion, analytics-modeling)*
 
 
 ### Developer Libraries/SDKs
