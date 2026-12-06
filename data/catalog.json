@@ -212,6 +212,16 @@
       "openness": "open-source"
     },
     {
+      "id": "pose-angles",
+      "title": "pose-angles",
+      "url": "https://github.com/AxelSportsAI/pose-angles",
+      "description": "Measures joint angles frame by frame on any sports video with MediaPipe, with an annotated video, CSV and GIF as output.",
+      "categoryId": "open-source-projects",
+      "sportTags": ["Multi-sport", "Soccer", "Basketball", "Tennis/Racquet"],
+      "aiCapabilities": ["computer-vision", "analytics-modeling"],
+      "openness": "open-source"
+    },
+    {
       "id": "video-tagging-events",
       "title": "Video Tagging Events",
       "url": "https://github.com/napo/videotaggingevents",
