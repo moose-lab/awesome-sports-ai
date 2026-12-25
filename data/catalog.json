@@ -192,6 +192,22 @@
       "openness": "open-source"
     },
     {
+      "id": "fanline-wire",
+      "title": "FanLine Wire",
+      "url": "https://fanlinewire.com/",
+      "description": "Provides live and pre-match FanDuel odds over REST, with player props for football and basketball and a keyless demo MCP server.",
+      "categoryId": "datasets-apis-feeds",
+      "sportTags": [
+        "American Football",
+        "Basketball",
+        "Multi-sport"
+      ],
+      "aiCapabilities": [
+        "data-ingestion"
+      ],
+      "openness": "commercial-reference"
+    },
+    {
       "id": "football-match-intelligence",
       "title": "football-match-intelligence",
       "url": "https://github.com/DataKnight1/football-match-intelligence",
