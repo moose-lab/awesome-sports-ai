@@ -740,6 +740,16 @@
       "sportTags": ["Soccer"],
       "aiCapabilities": ["analytics-modeling", "data-ingestion"],
       "openness": "open-source"
+    },
+    {
+      "id": "pacevault",
+      "title": "PaceVault",
+      "url": "https://pacevault.dev/",
+      "description": "Provides historical point-in-time basketball data via REST and MCP: game archives, decision-point line history, quarter lines, box scores, standings and rosters across 40+ competitions.",
+      "categoryId": "datasets-apis-feeds",
+      "sportTags": ["Basketball"],
+      "aiCapabilities": ["data-ingestion", "analytics-modeling"],
+      "openness": "free-dev-tier"
     }
   ],
   "recipes": [
