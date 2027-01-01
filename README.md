@@ -150,6 +150,7 @@ Open-source projects, open datasets, open APIs, reproducible research, and free 
 
 *Papers, benchmark datasets, simulation environments, and reproducible research references.*
 
+- **[DECOY](https://github.com/HATS-ICT/decoy)** - Provides a multi-agent simulator of Counter-Strike: Global Offensive with waypoint-level movement decisions and combat models trained on tournament data. *(Sports: Esports; AI: simulation-rl)*
 - **[Google Research Football](https://github.com/google-research/football)** - Provides a reinforcement-learning football environment for AI research. *(Sports: Soccer; AI: simulation-rl, benchmarking)*
 - **[SoccerNet](https://www.soccer-net.org/data)** - Provides datasets and benchmarks for soccer video understanding, action spotting, tracking, and game-state reconstruction. *(Sports: Soccer; AI: computer-vision, tracking, benchmarking)*
 - **[SportsMOT](https://deeperaction.github.io/datasets/sportsmot.html)** - Provides a multi-object tracking dataset across basketball, football, and volleyball scenes. *(Sports: Basketball, Soccer, Volleyball; AI: tracking, computer-vision, benchmarking)*

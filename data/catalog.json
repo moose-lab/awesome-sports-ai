@@ -622,6 +622,16 @@
       "openness": "open-source"
     },
     {
+      "id": "decoy",
+      "title": "DECOY",
+      "url": "https://github.com/HATS-ICT/decoy",
+      "description": "Provides a multi-agent simulator of Counter-Strike: Global Offensive with waypoint-level movement decisions and combat models trained on tournament data.",
+      "categoryId": "research-benchmarks",
+      "sportTags": ["Esports"],
+      "aiCapabilities": ["simulation-rl"],
+      "openness": "open-source"
+    },
+    {
       "id": "google-research-football",
       "title": "Google Research Football",
       "url": "https://github.com/google-research/football",
